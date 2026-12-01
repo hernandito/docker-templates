@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Plugin>
+  <Name>Black Box</Name>
+  <Overview><![CDATA[Streams your syslog, diagnostics, and a full USB boot-drive backup off-box to a Windows/SMB share in real time, so crash forensics and a rebuildable flash image survive even when the server goes down.]]></Overview>
+  <PluginURL>https://raw.githubusercontent.com/hernandito/Black.Box/main/blackbox.plg</PluginURL>
+  <PluginAuthor>hernandito</PluginAuthor>
+  <Support>https://github.com/hernandito/Black.Box/issues</Support>
+  <Project>https://github.com/hernandito/Black.Box</Project>
+  <ReadMe>https://raw.githubusercontent.com/hernandito/Black.Box/main/README.md</ReadMe>
+  <Category>Tools:System Tools:Utilities</Category>
+  <MinVer>6.12.0</MinVer>
+  <Icon>https://raw.githubusercontent.com/hernandito/Black.Box/main/black-box-icon.png</Icon>
+  <License>MIT</License>
+</Plugin>
