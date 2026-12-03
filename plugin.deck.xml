@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Plugin>
   <Name>Plugin Deck</Name>
-  <Overview><![CDATA[A replacement for Unraid's Plugins page: once installed, Plugins opens Plugin Deck instead of the stock Installed Plugins list. Every plugin sits in one slim list with Upgrade buttons on top, and the plugin you pick is shown beside it: its full changelog with what's new highlighted, its Community Applications details and screenshots, Support / Repo / Issues links, warnings for deprecated, flagged or moved plugins, and a plain account of what removing it would delete. Also lists the plugins you removed earlier for one-click reinstall, and lets you restyle it with your own CSS. Changes no Unraid files; the original Plugins page is one click away.]]></Overview>
+  <Overview><![CDATA[An improved, compact and more informative Plugins page. Once installed, Plugins opens Plugin Deck instead of the stock Installed Plugins list. Every plugin sits in one slim list with Upgrade buttons on top, and the plugin you pick is shown beside it: its full changelog with what's new highlighted, its Community Applications details and screenshots, Support / Repo / Issues links, warnings for deprecated, flagged or moved plugins, and a plain account of what removing it would delete. Also lists the plugins you removed earlier for one-click reinstall, and lets you restyle it with your own CSS. Changes no Unraid files; the original Plugins page is one click away.]]></Overview>
   <PluginURL>https://raw.githubusercontent.com/hernandito/plugin.deck/main/plugin.deck.plg</PluginURL>
   <PluginAuthor>hernandito</PluginAuthor>
-  <Support>https://github.com/hernandito/plugin.deck/issues</Support>
+  <Support>https://forums.unraid.net/topic/201516-plugin-plugin-deck-a-replacement-for-the-plugins-page/</Support>
   <Project>https://github.com/hernandito/plugin.deck</Project>
   <ReadMe>https://raw.githubusercontent.com/hernandito/plugin.deck/main/README.md</ReadMe>
   <Category>Tools:Utilities Tools:System</Category>
