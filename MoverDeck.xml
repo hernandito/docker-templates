@@ -4,7 +4,7 @@
   <Overview><![CDATA[See what the mover is doing right now, and what it did while you slept. Mover Deck adds a Mover tab with the file being moved and its progress, the queue, a speed graph (with a files-per-second line for runs of small files) and each drive's activity. Every run is recorded, overnight scheduled runs included: Last run, a chart of the recent days, Run history, and a page per run with its speed graph, the files it moved by folder, the drive each went to, and what was not moved and why. Waiting on cache shows what is still on each pool and why, the next scheduled run with an estimate of how long it will take, and each pool's space. Read-only towards the mover: it never starts, stops or changes it. History is kept in appdata. Based on Mover Dashboard by RapidMark.]]></Overview>
   <PluginURL>https://raw.githubusercontent.com/hernandito/Mover.Deck/main/mover.deck.plg</PluginURL>
   <PluginAuthor>hernandito</PluginAuthor>
-  <Support>https://github.com/hernandito/Mover.Deck/issues</Support>
+  <Support>https://forums.unraid.net/topic/201605-plugin-mover-deck-watch-the-mover-live-and-see-every-run-it-made-while-you-slept/</Support>
   <Project>https://github.com/hernandito/Mover.Deck</Project>
   <ReadMe>https://raw.githubusercontent.com/hernandito/Mover.Deck/main/README.md</ReadMe>
   <Category>Tools:Utilities Tools:System</Category>
