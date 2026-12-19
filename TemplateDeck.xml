@@ -4,7 +4,7 @@
   <Overview><![CDATA[Every change to your Docker templates, kept. When you click Apply on a container's edit page, unRAID forgets the settings it had before; Template Deck keeps every version: which port, path or variable changed, when, and from what to what, on a timeline of all changes or of one container, with a date strip, Containers on this day and a search. View any version, compare two, download one as .xml, or restore it (today's template is saved first, every restore can be undone, and unRAID's edit page opens so you apply it yourself). History is filled in at install from your Appdata Backup sets and old Docker Reports snapshots. Also: your containers at a glance (running, stopped, should be running, unhealthy) with start, stop, restart, WebUI, logs, console and edit from one popup; how last night's Appdata Backup went, read only; and a Template check for ports used twice, folders that don't exist, templates with no container and appdata folders no app uses. Changes nothing until you click, always after a confirmation. Lives under Settings, Utilities.]]></Overview>
   <PluginURL>https://raw.githubusercontent.com/hernandito/Template.Deck/main/template.deck.plg</PluginURL>
   <PluginAuthor>hernandito</PluginAuthor>
-  <Support>https://github.com/hernandito/Template.Deck/issues</Support>
+  <Support>https://forums.unraid.net/topic/201666-plugin-template-deck-every-change-to-your-docker-templates-kept/</Support>
   <Project>https://github.com/hernandito/Template.Deck</Project>
   <ReadMe>https://raw.githubusercontent.com/hernandito/Template.Deck/main/README.md</ReadMe>
   <Category>Tools:Utilities Tools:System</Category>
