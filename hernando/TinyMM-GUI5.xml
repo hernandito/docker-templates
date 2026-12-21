@@ -100,5 +100,5 @@
   </Data>  
   <WebUI>http://[IP]:[PORT:4000]</WebUI>
   <Banner>https://i.imgur.com/CU1cNL6.png</Banner>
-  <Icon>https://i.imgur.com/DF8Zdpk.png</Icon>
+  <Icon>https://raw.githubusercontent.com/hernandito/docker-templates/master/images/tinymm-gui5-icon.png</Icon>
 </Containers>
