@@ -8,7 +8,7 @@
   <Project>https://github.com/hernandito/plugin.deck</Project>
   <ReadMe>https://raw.githubusercontent.com/hernandito/plugin.deck/main/README.md</ReadMe>
   <Category>Tools:Utilities Tools:System</Category>
-  <MinVer>7.4.0</MinVer>
+  <MinVer>7.3.6</MinVer>
   <Icon>https://raw.githubusercontent.com/hernandito/plugin.deck/main/branding/logo2.png</Icon>
   <License>MIT</License>
   <Screenshot>https://raw.githubusercontent.com/hernandito/plugin.deck/main/screenshots/plugin-deck.png</Screenshot>
